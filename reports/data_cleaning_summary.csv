@@ -1,0 +1,11 @@
+Dataset,Records_Before,Records_After,Records_Diff,Nulls_Before,Nulls_After,Nulls_Handled,Duplicates_Before,Duplicates_After,Key_Action_Taken
+Customers,99441,99441,0,0,0,0,0,0,Verified unique customer_id & customer_unique_id; no missing values.
+Orders,99441,99441,0,4908,4908,0,0,0,Converted 5 timestamp columns to datetime; flagged 8 delivered orders with missing dates & 6 canceled orders with dates.
+Items,112650,112650,0,0,0,0,0,0,Checked price/freight anomalies (0 negative prices); validated shipping dates.
+Payments,103886,103886,0,0,0,0,0,0,Investigated 9 zero-value voucher/not_defined payments; 0 negative payments.
+Reviews,99224,99224,0,145903,87656,58247,0,0,"Filled 58,247 missing review_comment_message with ""No Comment""; converted dates to datetime."
+Products,32951,32951,0,2448,1838,610,0,0,"Filled 610 missing product_category_name with ""unknown""; identified weight outliers via IQR (>4300g)."
+Sellers,3095,3095,0,0,0,0,0,0,Validated seller_id uniqueness & city/state formatting; no missing values.
+Geolocation,1000163,738327,261836,0,0,0,261831,0,Identified exact duplicate zip-code coordinate rows (retained or deduplicated as per mapping need).
+Categories,71,71,0,0,0,0,0,0,Verified Portuguese-to-English category mapping; 0 missing values.
+TOTAL,1550922,1289086,261836,153259,94402,58857,261831,0,"All 9 datasets validated, standardized & audit-ready"

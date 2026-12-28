@@ -1,0 +1,21 @@
+Question,Chart,Observation
+1,01_monthly_sales_trend.png,"Highest observed month: 2017-11, BRL 926,487.22. Edge months may be incomplete."
+2,02_yearly_quarterly_sales.png,"Highest observed quarter: 2018Q1 (BRL 2,376,275.56); compare partial periods cautiously."
+3,03_daily_sales_distribution.png,"Mean BRL 12,786.75; median BRL 9,881.35. Calendar days without delivered sales included as zero."
+4,04_weekday_weekend_sales.png,"Average daily sales are highest on Weekday: BRL 13,404.27."
+5,05_monthly_aov_trend.png,Overall mean order value: BRL 159.83. Highest monthly AOV: 2016-08.
+6,06_customer_spending.png,Median customer spending BRL 107.78; mean BRL 165.17. Upper tail omitted from chart only.
+7,07_repeat_customers.png,Repeat customer rate: 3.00%; this is not cohort retention.
+8,08_top_customer_states.png,"Largest observed state: SP with 40,302 unique customers. A customer can appear in multiple states."
+9,09_customer_segmentation.png,"Largest fixed spending segment: Medium (100–<500) (45,840 customers). These bands differ from equal-sized SQL tertiles."
+10,10_cohort_retention.png,Month-1 average across observable cohorts: 0.32%. Blank cells are unobserved future months; no assumption of zero retention.
+11,11_top_product_categories.png,"Top category: health_beauty, BRL 1,233,131.72."
+12,12_product_price_distribution.png,Median item price BRL 74.90; 99th percentile BRL 887.08. All prices retained for calculations.
+13,13_category_price_boxplot.png,Highest median price among top categories: cool_stuff (BRL 129.90). Outliers are retained in calculations.
+14,14_seller_performance.png,"Active delivered-order sellers: 2,970; median sales BRL 846.17. Upper tail omitted from chart only."
+15,15_product_pareto_analysis.png,"8,352 of 32,216 products (25.9%) account for at least 80% of product sales."
+16,16_delivery_distribution.png,Median delivery time 27.32 days; 99th percentile 322.89 days. Missing or invalid dates excluded.
+17,17_actual_vs_estimated_delivery.png,Mean actual: 74.90 days; mean estimated: 83.35 days (same valid orders).
+18,18_monthly_late_delivery_rate.png,Overall late rate: 29.99%; highest observed month: 2018-09. Review monthly sample sizes before concluding.
+19,19_customer_geographical_distribution.png,"Mapped 96,076 distinct customer–ZIP pairs; 274 excluded for missing or out-of-range coordinates. Not exact addresses or route distances."
+20,20_state_delivery_performance.png,"Highest observed average delivery time: AC, 99.30 days (n=49). Compare sample sizes before ranking states."

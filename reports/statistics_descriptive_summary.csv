@@ -1,0 +1,13 @@
+Metric,Value
+Mean,159.83
+Median (Q2),105.28
+Mode,77.57
+Variance,47870.91
+Std Dev,218.79
+Range,13654.49
+Q1 (25th),61.85
+Q3 (75th),176.26
+IQR,114.41
+90th Percentile,305.92
+95th Percentile,446.23
+99th Percentile,1052.39

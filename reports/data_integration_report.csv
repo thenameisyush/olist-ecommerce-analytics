@@ -1,0 +1,9 @@
+Check Category,Metric,Expected (Base),Actual (Merged),Difference,Status
+Row Count Match,order_analytical_df vs orders,99441.0,99441.0,0.0,PASS
+Row Count Match,item_analytical_df vs items,112650.0,112650.0,0.0,PASS
+Primary Key Uniqueness,Duplicate order_id in order_analytical_df,0.0,0.0,0.0,PASS
+Composite Key Uniqueness,"Duplicate (order_id, order_item_id) in item_analytical_df",0.0,0.0,0.0,PASS
+Financial Reconciliation,Total Product Price (order_analytical_df vs items),13591643.7,13591643.7,0.0,PASS
+Financial Reconciliation,Total Product Price (item_analytical_df vs items),13591643.7,13591643.7,0.0,PASS
+Financial Reconciliation,Total Freight Value (order_analytical_df vs items),2251909.54,2251909.54,0.0,PASS
+Financial Reconciliation,Total Payment Value (order_analytical_df vs payments),16008872.12,16008872.12,0.0,PASS

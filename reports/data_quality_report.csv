@@ -1,0 +1,10 @@
+Dataset,Rows,Columns,Missing_Values,Missing_%,Cols_With_Missing,Duplicate_Rows,Memory_MB
+Customers,99441,5,0,0.0,0,0,32.66
+Orders,99441,8,4908,0.62,3,0,63.51
+Items,112650,7,0,0.0,0,0,42.51
+Payments,103886,5,0,0.0,0,0,19.4
+Reviews,99224,7,145903,21.01,2,0,48.21
+Products,32951,9,2448,0.83,8,0,7.3
+Sellers,3095,4,0,0.0,0,0,0.73
+Geolocation,1000163,5,0,0.0,0,261836,160.79
+Categories,71,2,0,0.0,0,0,0.01

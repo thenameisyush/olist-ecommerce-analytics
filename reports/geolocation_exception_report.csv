@@ -1,0 +1,3 @@
+Relationship,Total_Records,Unmatched_Records,Action_Taken
+Customers → Geolocation,99441,278,Preserve records and use LEFT JOIN
+Sellers → Geolocation,3095,7,Preserve records and use LEFT JOIN

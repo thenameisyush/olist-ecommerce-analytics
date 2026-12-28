@@ -1,0 +1,5 @@
+Table,Column,CSV_Total,MySQL_Total,Difference,Status
+order_items,price,13591643.70,13591643.70,0.00,PASS
+order_items,freight_value,2251909.54,2251909.54,0.00,PASS
+order_items,total_item_value,15843553.24,15843553.24,0.00,PASS
+payments,payment_value,16008872.12,16008872.12,0.00,PASS

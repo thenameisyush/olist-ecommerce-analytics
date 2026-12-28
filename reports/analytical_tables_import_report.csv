@@ -1,0 +1,3 @@
+Table,Expected_Records,Imported_Records,Status
+order_level_analytics,99441,99441,SUCCESS
+item_level_analytics,112650,112650,SUCCESS

@@ -1,0 +1,4 @@
+﻿backup/
+backups/
+data/backups/
+*.bak

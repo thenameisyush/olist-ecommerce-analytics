@@ -1,0 +1,10 @@
+Table,Expected_Records,Imported_Records,Time_Seconds,Status
+categories,74,74,0.11,SUCCESS
+geolocation_mapping,19015,19015,1.44,SUCCESS
+customers,99441,99441,9.64,SUCCESS
+sellers,3095,3095,3.59,SUCCESS
+products,32951,32951,4.75,SUCCESS
+orders,99441,99441,29.85,SUCCESS
+order_items,112650,112650,15.22,SUCCESS
+payments,103886,103886,5.31,SUCCESS
+reviews,99224,99224,8.36,SUCCESS

@@ -1,0 +1,8 @@
+Relationship,Total_Records,Matched_Records,Unmatched_Records,Status
+Orders → Customers,99441,99441,0,PASS
+Items → Orders,112650,112650,0,PASS
+Items → Products,112650,112650,0,PASS
+Items → Sellers,112650,112650,0,PASS
+Payments → Orders,103886,103886,0,PASS
+Reviews → Orders,99224,99224,0,PASS
+Products → Categories,32951,32951,0,PASS

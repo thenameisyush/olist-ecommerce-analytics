@@ -1,0 +1,8 @@
+Metric,Value,Remarks
+Original Records (geo_raw),1000163,Raw geolocation dataset rows
+Cleaned Records (geo_clean),738327,After deduplication & text standardization
+Removed Records (Duplicates),261836,Exact + standardized duplicate rows removed
+Invalid / Outside-Brazil Coordinates,33,Flagged/isolated via Brazil lat-lng bounds
+Unique ZIP Code Prefixes,19015,Distinct 5-digit Brazilian ZIP prefixes
+Final Mapping Records (zip_representative),19015,1-to-1 median lat/lng mapping per ZIP code
+Duplicate ZIPs in Final Mapping,0,Verified 0 duplicates (100% unique primary key)
