@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olist E-Commerce Analytics | Ayush Singh</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #0f172a; color: #e2e8f0; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #1e293b, #0f172a); padding: 3rem 1.5rem; text-align: center; border-bottom: 1px solid #334155; }
+    header h1 { font-size: 2.2rem; color: #f8fafc; margin-bottom: 0.5rem; }
+    header p { color: #94a3b8; max-width: 700px; margin: 0 auto 1.5rem; }
+    .btn { display: inline-block; background: #3b82f6; color: #fff; padding: 0.7rem 1.4rem; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 0.3rem; }
+    .btn-outline { background: transparent; border: 1px solid #475569; color: #e2e8f0; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2.5rem; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1.25rem; text-align: center; }
+    .card h2 { font-size: 1.8rem; color: #38bdf8; margin-bottom: 0.2rem; }
+    .card p { font-size: 0.9rem; color: #94a3b8; }
+    h3.section-title { font-size: 1.5rem; color: #f8fafc; margin: 2rem 0 1rem; border-left: 4px solid #3b82f6; padding-left: 0.75rem; }
+    .gallery { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .gallery img { width: 100%; border-radius: 10px; border: 1px solid #334155; }
+    .insights { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1.5rem 2rem; }
+    .insights li { margin-bottom: 0.75rem; color: #cbd5e1; }
+    footer { text-align: center; padding: 2rem; color: #64748b; border-top: 1px solid #334155; margin-top: 3rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Olist E-Commerce Analytics</h1>
+    <p>End-to-end data analytics project on 99,441+ orders across 9 relational tables using MySQL, Python (Pandas, Seaborn, SciPy), and a 5-page Power BI dashboard.</p>
+    <a class="btn" href="https://github.com/thenameisyush/olist-ecommerce-analytics" target="_blank">View GitHub Repo</a>
+    <a class="btn btn-outline" href="dashboards/Olist_Ecommerce_Analytics.pbix" download>Download .pbix File</a>
+  </header>
+
+  <div class="container">
+    <div class="kpis">
+      <div class="card"><h2>99,441</h2><p>Total Orders</p></div>
+      <div class="card"><h2>96,478</h2><p>Delivered Orders</p></div>
+      <div class="card"><h2>12.56 Days</h2><p>Avg. Delivery Time</p></div>
+      <div class="card"><h2>6.77%</h2><p>Late Delivery Rate</p></div>
+    </div>
+
+    <h3 class="section-title">Power BI Dashboard Showcase (5 Pages)</h3>
+    <div class="gallery">
+      <img src="reports/dashboard_screenshots/Screenshot%202026-12-28%20163346.png" alt="Dashboard Page 1" />
+      <img src="reports/dashboard_screenshots/Screenshot%202026-12-28%20163407.png" alt="Dashboard Page 2" />
+      <img src="reports/dashboard_screenshots/Screenshot%202026-12-28%20163427.png" alt="Dashboard Page 3" />
+      <img src="reports/dashboard_screenshots/Screenshot%202026-12-28%20163444.png" alt="Dashboard Page 4" />
+      <img src="reports/dashboard_screenshots/Screenshot%202026-12-28%20163501.png" alt="Dashboard Page 5" />
+    </div>
+
+    <h3 class="section-title">Key Business Insights & Recommendations</h3>
+    <div class="insights">
+      <ul>
+        <li><strong>Customer Retention (~3% Repeat Rate):</strong> Launch 30–60 day post-purchase coupons and loyalty rewards to shorten the ~104.77-day repeat purchase cycle.</li>
+        <li><strong>Delivery Delays (6.77% Late Rate):</strong> Late deliveries significantly reduce customer review scores (confirmed via Mann-Whitney U test). Introduce stricter seller dispatch SLAs and regional hubs.</li>
+        <li><strong>Shipping Cost Drivers:</strong> Product weight and volume strongly drive freight value (verified through correlation & linear regression). Add free-shipping cart thresholds to improve checkout conversion.</li>
+        <li><strong>Regional Concentration:</strong> Demand is heavily concentrated in SP, RJ, and MG. Run targeted category campaigns in underpenetrated states to diversify revenue.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    Built by Ayush Singh &bull; MySQL &bull; Python &bull; Power BI
+  </footer>
+</body>
+</html>
